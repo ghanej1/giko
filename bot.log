@@ -1,0 +1,45 @@
+2026-03-12 13:11:37,551 | INFO | __main__ | 🗄️ إنشاء جداول قاعدة البيانات...
+2026-03-12 13:11:37,877 | INFO | __main__ | ✅ تم فحص وتحديث جداول قاعدة البيانات
+2026-03-12 13:11:37,916 | INFO | __main__ | ✅ تم إنشاء إعدادات البوت الافتراضية
+2026-03-12 13:11:38,478 | INFO | __main__ | ==================================================
+2026-03-12 13:11:38,479 | INFO | __main__ | 🚀 ICS Trading Bot v14 — بدء التشغيل
+2026-03-12 13:11:38,479 | INFO | __main__ | ==================================================
+2026-03-12 13:11:38,479 | INFO | __main__ | ✅ محرك التداول يعمل في خيط مستقل
+2026-03-12 13:11:38,480 | INFO | __main__ | ✅ مدير الاشتراكات يعمل في خيط مستقل
+2026-03-12 13:11:38,480 | INFO | __main__ | ✅ بوت التيلجرام جاهز — يستقبل الأوامر الآن
+2026-03-12 13:11:38,481 | INFO | __main__ | ==================================================
+2026-03-12 13:11:38,774 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getMe "HTTP/1.1 200 OK"
+2026-03-12 13:11:38,858 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/deleteWebhook "HTTP/1.1 200 OK"
+2026-03-12 13:11:38,860 | INFO | telegram.ext.Application | Application started
+2026-03-12 13:11:49,102 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:11:59,183 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:12:09,266 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:12:19,346 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:12:29,428 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:12:39,509 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:12:49,590 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:12:59,673 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:13:09,755 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:13:16,703 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:13:17,055 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/sendMessage "HTTP/1.1 200 OK"
+2026-03-12 13:13:19,311 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:13:19,399 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-03-12 13:13:19,507 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/editMessageText "HTTP/1.1 200 OK"
+2026-03-12 13:13:21,085 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:13:21,175 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-03-12 13:13:21,319 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/editMessageText "HTTP/1.1 200 OK"
+2026-03-12 13:13:25,439 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:13:25,553 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/sendMessage "HTTP/1.1 200 OK"
+2026-03-12 13:13:30,761 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:13:31,084 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/sendMessage "HTTP/1.1 200 OK"
+2026-03-12 13:13:37,113 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/sendMessage "HTTP/1.1 200 OK"
+2026-03-12 13:13:40,846 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:13:48,576 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:13:48,827 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-03-12 13:13:48,932 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/editMessageText "HTTP/1.1 200 OK"
+2026-03-12 13:13:51,175 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:13:51,267 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-03-12 13:13:51,429 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/editMessageText "HTTP/1.1 200 OK"
+2026-03-12 13:14:01,260 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:14:11,344 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
+2026-03-12 13:14:21,424 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot8634902785:AAHdtHZkwSpUcjTJn2FGlz5UY8FtGIV4Hfg/getUpdates "HTTP/1.1 200 OK"
